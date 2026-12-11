@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>LexiconUI</AssemblyName>
+    <AssemblyTitle>Lexicon UI</AssemblyTitle>
+    <Product>Lexicon UI</Product>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>LexiconUI</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>
